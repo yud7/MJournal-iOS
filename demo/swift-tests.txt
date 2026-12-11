@@ -1,0 +1,18 @@
+swift test • 2026-12-12
+PASS testAbsentCannotReceiveGrade
+PASS testConfirmationProtectsAllSubjects
+PASS testCorruptFileIsNotSilentlyReplaced
+PASS testDemoMatchesRubric
+PASS testDutyCountsAsPresentButBlocksGrades
+PASS testEveryRestrictedStatus
+PASS testFailedSaveDoesNotPublishChanges
+PASS testGradeReplacementAndRemoval
+PASS testInvalidStudentAndSquad
+PASS testIsolationBySquad
+PASS testLateIsGradable
+PASS testLimitsAndInvalidGrade
+PASS testNoGradesHasNoAverage
+PASS testPeriodIncludesBothDatesAndSingleDay
+PASS testPersistReopenAndReset
+PASS testSummaryUsesRawMarksAndCountsStudentDays
+Executed 16 tests, with 0 failures (0 unexpected) in 0.007 (0.010) seconds

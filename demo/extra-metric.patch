@@ -1,0 +1,26 @@
+--- a/app/Domain/Journal.swift
++++ b/app/Domain/Journal.swift
+@@ -107,2 +107,3 @@
+     let statuses: [Status]
++    var excellentCount: Int { grades.filter { $0 == 5 }.count }
+     var present: Int { statuses.filter(\.countsAsPresent).count }
+--- a/app/UI/Report.swift
++++ b/app/UI/Report.swift
+@@ -139,3 +139,3 @@
+                     VStack(alignment: .leading, spacing: 12) {
+-                        Text("Распределение оценок").font(.headline)
++                        SectionHeading(text: "Распределение оценок", hint: "Пятёрок · \(data.excellentCount)")
+                         Chart(1...5, id: \.self) { mark in
+--- a/tests/Core/JournalTests.swift
++++ b/tests/Core/JournalTests.swift
+@@ -10,2 +10,10 @@
+         try book.setGrade(value, squad: 101, student: student, subject: subject, day: .third)
++    }
++
++    func testExcellentCountFollowsPeriod() throws {
++        try grade(5)
++        let unit = book.squads[0]
++        XCTAssertEqual(unit.summary(.informatics).excellentCount, 7)
++        XCTAssertEqual(unit.summary(.informatics, days: [.third]).excellentCount, 3)
++        XCTAssertEqual(unit.summary(.informatics, days: []).excellentCount, 0)
+     }

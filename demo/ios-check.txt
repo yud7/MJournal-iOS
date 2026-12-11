@@ -1,0 +1,11 @@
+start PASS
+squads PASS
+initial PASS mean=3.50
+editor PASS mean=3.50
+saved PASS mark=5 mean=4.00
+reopened PASS mark=5 mean=4.00
+blocked PASS absent rejected; unchanged
+card PASS grades=4,3,5
+attendance PASS
+roster PASS
+stats PASS
