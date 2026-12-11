@@ -1,0 +1,412 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		97BCE32829B4D14CF745FD11 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				SWIFT_VERSION = "5.0";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				CODE_SIGN_STYLE = "Automatic";
+				TARGETED_DEVICE_FAMILY = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ENABLE_TESTABILITY = "YES";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				ONLY_ACTIVE_ARCH = "YES";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+			};
+			name = "Debug";
+		};
+		1E275A08B400AEFBBAC0E767 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				SWIFT_VERSION = "5.0";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				CODE_SIGN_STYLE = "Automatic";
+				TARGETED_DEVICE_FAMILY = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+			name = "Release";
+		};
+		AFD9A45B59A81965611B8BD8 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				97BCE32829B4D14CF745FD11,
+				1E275A08B400AEFBBAC0E767,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		1771E1F12797BFC3A7E67A14 = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "MJournal.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		9748B0F8C3D39E7F8890842C = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "app/Data/JournalStore.swift";
+			sourceTree = "<group>";
+		};
+		2D3C91D1AA0D5D661E782446 = {
+			isa = "PBXBuildFile";
+			fileRef = 9748B0F8C3D39E7F8890842C;
+		};
+		85E7667E8C5B56C02981DB46 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "app/Domain/Journal.swift";
+			sourceTree = "<group>";
+		};
+		0A483EA224A0B9131A7BEC72 = {
+			isa = "PBXBuildFile";
+			fileRef = 85E7667E8C5B56C02981DB46;
+		};
+		D3F5976288CF8F262C533744 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "app/MJournalApp.swift";
+			sourceTree = "<group>";
+		};
+		E86652B0ACF8F9A3880DE0D9 = {
+			isa = "PBXBuildFile";
+			fileRef = D3F5976288CF8F262C533744;
+		};
+		7C343B95C7F0166C7003ED23 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "app/UI/Home.swift";
+			sourceTree = "<group>";
+		};
+		74B1FFD92D48A19B036BC2E8 = {
+			isa = "PBXBuildFile";
+			fileRef = 7C343B95C7F0166C7003ED23;
+		};
+		0C3F18771BEAB3ED142C4F1E = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "app/UI/Report.swift";
+			sourceTree = "<group>";
+		};
+		228983816D05D4A7ADED345C = {
+			isa = "PBXBuildFile";
+			fileRef = 0C3F18771BEAB3ED142C4F1E;
+		};
+		67ED0DAD8190843DB98A0D9C = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "app/UI/SquadView.swift";
+			sourceTree = "<group>";
+		};
+		4968ECA4A8D6B6D62AA86168 = {
+			isa = "PBXBuildFile";
+			fileRef = 67ED0DAD8190843DB98A0D9C;
+		};
+		CDB0FDF848E2F256DE6B6091 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "app/UI/Style.swift";
+			sourceTree = "<group>";
+		};
+		3CE8888764C2E5B4FE2042A4 = {
+			isa = "PBXBuildFile";
+			fileRef = CDB0FDF848E2F256DE6B6091;
+		};
+		3685E330EC5277A9DD5661C6 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "folder.assetcatalog";
+			path = "app/Assets.xcassets";
+			sourceTree = "<group>";
+		};
+		7A104738973573B63F13BDC7 = {
+			isa = "PBXBuildFile";
+			fileRef = 3685E330EC5277A9DD5661C6;
+		};
+		CF3A38AAE43900FC93F4BE7D = {
+			isa = "PBXGroup";
+			children = (
+				9748B0F8C3D39E7F8890842C,
+				85E7667E8C5B56C02981DB46,
+				D3F5976288CF8F262C533744,
+				7C343B95C7F0166C7003ED23,
+				0C3F18771BEAB3ED142C4F1E,
+				67ED0DAD8190843DB98A0D9C,
+				CDB0FDF848E2F256DE6B6091,
+				3685E330EC5277A9DD5661C6,
+			);
+			name = "app";
+			sourceTree = "<group>";
+		};
+		EF5C53CAACA00CAC252A3767 = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				2D3C91D1AA0D5D661E782446,
+				0A483EA224A0B9131A7BEC72,
+				E86652B0ACF8F9A3880DE0D9,
+				74B1FFD92D48A19B036BC2E8,
+				228983816D05D4A7ADED345C,
+				4968ECA4A8D6B6D62AA86168,
+				3CE8888764C2E5B4FE2042A4,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D18190781511FBF5C0C11212 = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA9F94F2F6D4064204593530 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				7A104738973573B63F13BDC7,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D05EB673BB58A196CD43DA19 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "ru.mjournal.demo";
+				GENERATE_INFOPLIST_FILE = "YES";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "1.0.0";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				INFOPLIST_KEY_CFBundleDisplayName = "MJournal";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+				INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = "YES";
+			};
+			name = "Debug";
+		};
+		EA545F067762E1FF7521E9CA = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "ru.mjournal.demo";
+				GENERATE_INFOPLIST_FILE = "YES";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "1.0.0";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				INFOPLIST_KEY_CFBundleDisplayName = "MJournal";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+				INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = "YES";
+			};
+			name = "Release";
+		};
+		68F464470BA6F138911FD3D8 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				D05EB673BB58A196CD43DA19,
+				EA545F067762E1FF7521E9CA,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		06358B3CFC7256494DBDBDC0 = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = 68F464470BA6F138911FD3D8;
+			buildPhases = (
+				EF5C53CAACA00CAC252A3767,
+				D18190781511FBF5C0C11212,
+				FA9F94F2F6D4064204593530,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "MJournal";
+			productName = "MJournal";
+			productReference = 1771E1F12797BFC3A7E67A14;
+			productType = "com.apple.product-type.application";
+		};
+		9A5F9A8CCC3EDA7A56203BC0 = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.cfbundle";
+			includeInIndex = 0;
+			path = "MJournalUITests.xctest";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		9A813AB0401C994F2CCCE5BD = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "tests/UI/ScenarioTests.swift";
+			sourceTree = "<group>";
+		};
+		36F860A523D3461CF51270C3 = {
+			isa = "PBXBuildFile";
+			fileRef = 9A813AB0401C994F2CCCE5BD;
+		};
+		642E5B8DBF1C701C5DDF4741 = {
+			isa = "PBXGroup";
+			children = (
+				9A813AB0401C994F2CCCE5BD,
+			);
+			name = "tests/UI";
+			sourceTree = "<group>";
+		};
+		F5243A583EFA14F9B860A17B = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				36F860A523D3461CF51270C3,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFB47ACE1D59B459E8D4410B = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		224071884A258C6F6E09E9E3 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D799BAE6088A90139B415FCC = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = 98F54143AB4E86B28C3AFEE0;
+			proxyType = 1;
+			remoteGlobalIDString = 06358B3CFC7256494DBDBDC0;
+			remoteInfo = "MJournal";
+		};
+		E9FAD0C6CD43534327C0AF90 = {
+			isa = "PBXTargetDependency";
+			target = 06358B3CFC7256494DBDBDC0;
+			targetProxy = D799BAE6088A90139B415FCC;
+		};
+		E36D8CCF138D155843B3139C = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "ru.mjournal.demo.uitests";
+				GENERATE_INFOPLIST_FILE = "YES";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "1.0.0";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				TEST_TARGET_NAME = "MJournal";
+			};
+			name = "Debug";
+		};
+		8EC10580A4F42234CFEC08FF = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "ru.mjournal.demo.uitests";
+				GENERATE_INFOPLIST_FILE = "YES";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "1.0.0";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				TEST_TARGET_NAME = "MJournal";
+			};
+			name = "Release";
+		};
+		656910B0307662E1288A9C1E = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				E36D8CCF138D155843B3139C,
+				8EC10580A4F42234CFEC08FF,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		9ACC0FF2A22995CF7CD6F5F7 = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = 656910B0307662E1288A9C1E;
+			buildPhases = (
+				F5243A583EFA14F9B860A17B,
+				AFB47ACE1D59B459E8D4410B,
+				224071884A258C6F6E09E9E3,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E9FAD0C6CD43534327C0AF90,
+			);
+			name = "MJournalUITests";
+			productName = "MJournalUITests";
+			productReference = 9A5F9A8CCC3EDA7A56203BC0;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		FBDC4F23F93125BBEEAE800C = {
+			isa = "PBXGroup";
+			children = (
+				1771E1F12797BFC3A7E67A14,
+				9A5F9A8CCC3EDA7A56203BC0,
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		54FD1711209FB1C078109237 = {
+			isa = "PBXGroup";
+			children = (
+				CF3A38AAE43900FC93F4BE7D,
+				642E5B8DBF1C701C5DDF4741,
+				FBDC4F23F93125BBEEAE800C,
+			);
+			sourceTree = "<group>";
+		};
+		98F54143AB4E86B28C3AFEE0 = {
+			isa = "PBXProject";
+			attributes = {
+				LastUpgradeCheck = "1530";
+				TargetAttributes = {
+					06358B3CFC7256494DBDBDC0 = {
+						CreatedOnToolsVersion = "15.3";
+					};
+					9ACC0FF2A22995CF7CD6F5F7 = {
+						CreatedOnToolsVersion = "15.3";
+						TestTargetID = 06358B3CFC7256494DBDBDC0;
+					};
+				};
+			};
+			buildConfigurationList = AFD9A45B59A81965611B8BD8;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "ru";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"ru",
+				"en",
+				"Base",
+			);
+			mainGroup = 54FD1711209FB1C078109237;
+			productRefGroup = FBDC4F23F93125BBEEAE800C;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				06358B3CFC7256494DBDBDC0,
+				9ACC0FF2A22995CF7CD6F5F7,
+			);
+		};
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0;
+}
